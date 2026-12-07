@@ -441,6 +441,7 @@ jobs:
           GAME_DIR="$RUNNER_TEMP/GameFiles"
           OUTPUT="$RUNNER_TEMP/NxNative.ipa"
  
+          brew install glslang
           python -m pip install lz4 "capstone>=5,<6" fonttools nsz zbic backports.zstd
           
           python scripts/build_ipa_from_nsp.py \
