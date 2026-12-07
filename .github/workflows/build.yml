@@ -441,6 +441,8 @@ jobs:
           GAME_DIR="$RUNNER_TEMP/GameFiles"
           OUTPUT="$RUNNER_TEMP/NxNative.ipa"
  
+          python -m pip install lz4 "capstone>=5,<6" fonttools nsz zbic backports.zstd
+          
           python scripts/build_ipa_from_nsp.py \
             "$GAME_DIR" \
             -k "$WORK/prod.keys" \
